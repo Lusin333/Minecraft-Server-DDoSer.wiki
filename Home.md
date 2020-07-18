@@ -3,7 +3,7 @@
 ## Synopsis
 This app is for anyone that wants to DDoS some stupid kid's Minecraft server. What you are seeing is a tool of evil, a tool of revenge.  This Minecraft hack works on all servers, and the best part is that it's free!
 
-For more important information, click the "About" Button in the app.
+For more important information, click the **"About"** Button in the app.
 
 ## History
 ### The Beginning
@@ -33,7 +33,7 @@ The Minecraft Server DDoS'er was used on FlamingPaw's Server.  It took only a fe
 
 
 ## Follow Lusin
-[Lusin's Youtube](https://www.youtube.com/c/Lusin333?sub_confirmation=1)
-[Lusin's Github](https://github.com/Lusin333)
-[Lusin's Twitter](https://twitter.com/Lusin333)
-[Lusin's Instagram](https://instagram.com/LusinCriminal)
+* [Lusin's Youtube](https://www.youtube.com/c/Lusin333?sub_confirmation=1)
+* [Lusin's Github](https://github.com/Lusin333)
+* [Lusin's Twitter](https://twitter.com/Lusin333)
+* [Lusin's Instagram](https://instagram.com/LusinCriminal)
