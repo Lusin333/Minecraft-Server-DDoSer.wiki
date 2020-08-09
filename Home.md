@@ -14,7 +14,7 @@ For more important information, click the **"About"** Button in the app.
 
 Everyone loved Lusin on ShockNetwork. They worshiped Lusin like a king.
 
-Lusin once defeated 100 players in a legendary PVP on ShockNetwork, and afterwards, Lusin apologized. ...  **TO ABSOLUTELY NOBODY!**  Because the King does whatever the fuck he wants.
+Lusin once defeated 666 players in a legendary PVP on ShockNetwork, and afterwards, Lusin apologized. ...  **TO ABSOLUTELY NOBODY!**  Because the King does whatever the fuck he wants.
 
 ***
 
