@@ -5,6 +5,9 @@ This app is for anyone that wants to DDoS some stupid kid's Minecraft server. Wh
 
 For more important information, click the **"About"** Button in the app.
 
+## Download
+**[Minecraft Server DDoSer DOWNLOAD](https://github.com/Lusin333/Minecraft-Server-DDoSer/releases/download/2020-08-09/Meinkraft.Server.DDoS.er.exe)**
+
 ## History
 ### The Beginning
 666 years ago, Lusin played on a Minecraft server named ShockNetwork hosted by a friend named FlamingPaw.  There was many good times, and Lusin dominated the server with epic skills and awesome hacks.
@@ -31,6 +34,7 @@ Thanks to the versatility of HolyC, Lusin continued to optimize the Meinkraft Se
 ### Lesson Learned
 The Minecraft Server DDoS'er was used on FlamingPaw's Server.  It took only a few hours before FlamingPaw apologized and accepted that Lusin was right:  **My Little Pony is the greatest anime of all-time.**
 
+***
 
 ## Follow Lusin
 * [Lusin's Youtube](https://www.youtube.com/c/Lusin333?sub_confirmation=1)
