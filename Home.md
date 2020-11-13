@@ -19,11 +19,7 @@ Lusin once defeated 666 players in a legendary PVP on ShockNetwork, and afterwar
 ***
 
 ### Development of the Meinkraft Server DDoS'er
-One day, FlamingPaw said Spongebob was a better anime than My Little Pony.
-
-Lusin was insulted.  How dare FlamingPaw think that Spongebob is a superior anime to My Little Pony!
-
-Thus Lusin swore revenge on FlamingPaw:  the development of the Meinkraft Server DDoS'er began.
+One day, FlamingPaw said Spongebob was a better anime than My Little Pony.  Lusin was insulted.  How dare FlamingPaw think that Spongebob is a superior anime to My Little Pony!  Thus Lusin swore revenge on FlamingPaw - by starting development of the Meinkraft Server DDoS'er.
 
 Lusin wrote the entire software in HolyC, and since Lusin is the greatest programmer who has ever lived, the Meinkraft Server DDoS'er was mostly finished and operational within 2 weeks.
 
