@@ -37,7 +37,6 @@ The Minecraft Server DDoS'er was used on FlamingPaw's Server.  It took only a fe
 ***
 
 ## Follow Lusin
-## Follow Lusin
 * 🎥 [Lusin's Youtube](https://www.Youtube.com/c/Lusin333?sub_confirmation=1)
 * 🐦 [Lusin's Twitter](https://Twitter.com/Lusin333)
 * 📸 [Lusin's Instagram](https://Instagram.com/LusinCriminal)
